@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js / Build
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Debug & Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+*.tmp
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# AI Scratch & Notes
+tmp/
+temp/
+scratch/
+notes/
+NOTES.md
+PLAN.md
+TODO.md
+SCRATCH.md
+WALKTHROUGH.md
+*.draft.md
+.gemini/
+.claude/
+.cursor/
+.codex/
+.agent/
